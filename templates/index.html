@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="hero text-center py-5 fade-in">
+    <h1 class="gradient-text display-4">Empowering Voters with Information</h1>
+    <p class="lead mt-3">Vote Smart AI is your independent, neutral guide to political parties, welfare schemes, and governance in Tamil Nadu.</p>
+    <div class="mt-4">
+        <a href="/parties" class="btn btn-primary btn-lg mx-2">Explore Parties</a>
+        <a href="/chat" class="btn btn-secondary btn-lg mx-2">Ask AI Assistant</a>
+    </div>
+</section>
+
+<section class="features mt-5 fade-in">
+    <div class="grid">
+        <div class="feature-card glass-card mx-2 my-2">
+            <h3>🏛️ Know the Parties</h3>
+            <p>Read about their ideology, history, and key leaders in English and Tamil.</p>
+            <a href="/parties" class="btn btn-link mt-2">Learn More &rarr;</a>
+        </div>
+        <div class="feature-card glass-card mx-2 my-2">
+            <h3>📊 Compare Policies</h3>
+            <p>Our interactive tool lets you compare parties side-by-side.</p>
+            <a href="/compare" class="btn btn-link mt-2">Try it Out &rarr;</a>
+        </div>
+        <div class="feature-card glass-card mx-2 my-2">
+            <h3>📝 Track Schemes</h3>
+            <p>Find out which government schemes are available for you and who introduced them.</p>
+            <a href="/schemes" class="btn btn-link mt-2">View Schemes &rarr;</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

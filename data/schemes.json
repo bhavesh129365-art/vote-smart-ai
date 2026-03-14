@@ -1,0 +1,74 @@
+[
+    {
+        "id": "scheme_001",
+        "partyId": "dmk",
+        "partyName": "DMK",
+        "name": "Kalaignar Magalir Urimai Thittam",
+        "description": "Monthly financial assistance of ₹1,000 to eligible women heads of families to improve their livelihood and financial independence.",
+        "yearIntroduced": 2023,
+        "category": "Welfare"
+    },
+    {
+        "id": "scheme_002",
+        "partyId": "dmk",
+        "partyName": "DMK",
+        "name": "Chief Minister's Breakfast Scheme",
+        "description": "Free nutritious breakfast provided to students of classes I to V in government schools to prevent hunger and improve attendance/learning.",
+        "yearIntroduced": 2022,
+        "category": "Education & Health"
+    },
+    {
+        "id": "scheme_003",
+        "partyId": "aiadmk",
+        "partyName": "AIADMK",
+        "name": "Amma Canteens (Unavagam)",
+        "description": "Chain of highly subsidized restaurants providing hygienic and affordable food (Idlis for ₹1, variety rice for ₹5) for daily wage laborers and low-income groups.",
+        "yearIntroduced": 2013,
+        "category": "Food Security"
+    },
+    {
+        "id": "scheme_004",
+        "partyId": "aiadmk",
+        "partyName": "AIADMK",
+        "name": "Cradle Baby Scheme",
+        "description": "Allows parents to surrender their female infants anonymously to the government to prevent female infanticide. These babies are then placed for adoption.",
+        "yearIntroduced": 1992,
+        "category": "Social Welfare"
+    },
+    {
+        "id": "scheme_005",
+        "partyId": "dmk",
+        "partyName": "DMK",
+        "name": "Samathuvapuram (Equality Villages)",
+        "description": "Creation of special villages where people of all castes live together, aiming to eradicate caste discrimination. Beneficiaries receive free houses.",
+        "yearIntroduced": 1997,
+        "category": "Social Equality"
+    },
+    {
+        "id": "scheme_006",
+        "partyId": "aiadmk",
+        "partyName": "AIADMK",
+        "name": "Free Laptop Scheme",
+        "description": "Distribution of free laptop computers to students studying in government and government-aided schools/colleges to facilitate digital learning.",
+        "yearIntroduced": 2011,
+        "category": "Education"
+    },
+    {
+        "id": "scheme_007",
+        "partyId": "dmk",
+        "partyName": "DMK",
+        "name": "Free Bus Travel for Women",
+        "description": "Allows women to travel free of cost in ordinary fare government city and town buses, boosting female workforce participation.",
+        "yearIntroduced": 2021,
+        "category": "Women Empowerment"
+    },
+    {
+        "id": "scheme_008",
+        "partyId": "aiadmk",
+        "partyName": "AIADMK",
+        "name": "Thalikku Thangam Thittam",
+        "description": "Provides financial assistance and gold for making 'Thali' (Mangalsutra) for the marriage of educated daughters of poor parents.",
+        "yearIntroduced": 2011,
+        "category": "Women Welfare"
+    }
+]

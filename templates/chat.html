@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="chat-container glass-card mx-auto mt-4 fade-in" style="max-width: 700px; height: 75vh; display: flex; flex-direction: column;">
+    <div class="chat-header pb-3 mb-3 border-bottom text-center">
+        <h2 class="m-0">Vote Smart AI Assistant 🤖</h2>
+        <p class="text-muted m-0 mt-1">Ask anything about Tamil Nadu politics, parties, or welfare schemes.</p>
+    </div>
+    
+    <div class="chat-messages flex-grow-1" id="chatMessages" style="overflow-y: auto; padding-right: 10px;">
+        <div class="message bot mb-3">
+            <div class="message-content">
+                Vanakkam! 🙏 I am your Vote Smart AI assistant. How can I help you learn about Tamil Nadu's political landscape today?
+            </div>
+        </div>
+    </div>
+    
+    <div class="chat-input-area mt-3 d-flex border-top pt-3">
+        <input type="text" id="chatInput" class="form-control mr-2" placeholder="Type your question here (e.g., 'Tell me about DMK')..." autocomplete="off">
+        <button id="sendMessageBtn" class="btn btn-primary">Send</button>
+    </div>
+</div>
+{% endblock %}

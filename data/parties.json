@@ -1,0 +1,42 @@
+[
+    {
+        "id": "dmk",
+        "name": "Dravida Munnetra Kazhagam (திராவிட முன்னேற்றக் கழகம்)",
+        "shortName": "DMK",
+        "leader": "M. K. Stalin",
+        "symbol": "Rising Sun",
+        "ideology": ["Social Democracy", "Dravidian Nationalism", "Secularism"],
+        "founded": 1949,
+        "color": "#D32F2F"
+    },
+    {
+        "id": "aiadmk",
+        "name": "All India Anna Dravida Munnetra Kazhagam (அனைத்திந்திய அண்ணா திராவிட முன்னேற்றக் கழகம்)",
+        "shortName": "AIADMK",
+        "leader": "Edappadi K. Palaniswami",
+        "symbol": "Two Leaves",
+        "ideology": ["Social Democracy", "Populism", "Dravidian Nationalism"],
+        "founded": 1972,
+        "color": "#388E3C"
+    },
+    {
+        "id": "mnm",
+        "name": "Makkal Needhi Maiam (மக்கள் நீதி மய்யம்)",
+        "shortName": "MNM",
+        "leader": "Kamal Haasan",
+        "symbol": "Battery Torch",
+        "ideology": ["Centrism", "Anti-corruption", "Secularism"],
+        "founded": 2018,
+        "color": "#1976D2"
+    },
+    {
+        "id": "ntk",
+        "name": "Naam Tamilar Katchi (நாம் தமிழர் கட்சி)",
+        "shortName": "NTK",
+        "leader": "Seeman",
+        "symbol": "Sugarcane Farmer",
+        "ideology": ["Tamil Nationalism", "Environmentalism", "Anti-globalization"],
+        "founded": 2010,
+        "color": "#D84315"
+    }
+]

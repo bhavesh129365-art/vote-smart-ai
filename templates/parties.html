@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1 class="page-title mb-4 fade-in">Political Parties of Tamil Nadu</h1>
+
+<div class="party-grid">
+    {% for party in parties %}
+    <div class="party-card glass-card fade-in" style="border-top: 4px solid {{ party.color }};">
+        <div class="party-header">
+            <h2>{{ party.name }}</h2>
+            <span class="badge" style="background-color: {{ party.color }}; color: white;">{{ party.shortName }}</span>
+        </div>
+        <div class="party-body mt-3">
+            <p><strong>Leader:</strong> {{ party.leader }}</p>
+            <p><strong>Founded:</strong> {{ party.founded }}</p>
+            <p><strong>Symbol:</strong> {{ party.symbol }}</p>
+            <div class="ideologies mt-3">
+                <strong>Ideologies:</strong>
+                <div class="tags mt-2">
+                    {% for ideology in party.ideology %}
+                    <span class="tag">{{ ideology }}</span>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}
